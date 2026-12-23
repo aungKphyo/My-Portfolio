@@ -24,6 +24,7 @@ body{
     border-bottom: 1px solid rgba(255,255,255,0.05);
     position: sticky;
     top: 0;
+    z-index: 1000;
 }
 .logo{
     display: flex;
